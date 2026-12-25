@@ -1,0 +1,7 @@
+{
+  "uuid": "s540-power@savelov",
+  "name": "S540 power and fan speed",
+  "description": "Shows total power and fan speed of the Lenovo IdeaPad S540-14API in the top bar. Needs the s540_fan driver.",
+  "shell-version": ["50"],
+  "url": "https://github.com/savelov/ideapad-s540-fan"
+}
