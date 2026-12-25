@@ -24,15 +24,9 @@ With Secure Boot on, the installer asks to enrol this PC's signing key once.
 
 ## GNOME top bar indicator
 
-`gnome-extension/` holds an optional extension that shows total power (average
-of three readings) and the faster fan, for example `8 W · 3100 RPM`, with the
-other readings in its menu.
-
-    mkdir -p ~/.local/share/gnome-shell/extensions
-    cp -r gnome-extension/s540-power@savelov ~/.local/share/gnome-shell/extensions/
-
-Log out and back in, then run `gnome-extensions enable s540-power@savelov`.
-Tested on GNOME 50.
+[laptop-power-indicator](https://github.com/savelov/laptop-power-indicator) shows
+power and fan speed in the top bar, for example `8 W · 3100 RPM`, with the other
+readings in its menu.
 
 ## How it works
 
